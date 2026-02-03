@@ -12,7 +12,7 @@ readme = "README.md"
 serde = { version = "1", features = ["derive"] }
 buffers = { path = "../buffers", package = "librqbit-buffers", version = "4.2" }
 clone_to_owned = { path = "../clone_to_owned", package = "librqbit-clone-to-owned", version = "3" }
-bytes = "1.7.1"
+bytes = "1.11.1"
 atoi = "2.0.0"
 thiserror = "2.0.12"
 arrayvec = "0.7.6"
