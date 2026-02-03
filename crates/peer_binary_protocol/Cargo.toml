@@ -18,7 +18,7 @@ clone_to_owned = { path = "../clone_to_owned", package = "librqbit-clone-to-owne
 librqbit-core = { path = "../librqbit_core", default-features = false, version = "5" }
 bitvec = "1"
 anyhow = "1"
-bytes = "1.7.1"
+bytes = "1.11.1"
 itertools = "0.14"
 thiserror = "2.0.12"
 tracing = "0.1.41"
